@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="TreeTurtle logo">
+<rect width="96" height="96" rx="22" fill="#0B0F0B"/>
+<polygon points="48,12 78,29 78,63 48,80 18,63 18,29" fill="#123A22" stroke="#5BFF8F" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M48 12 V30 M78 29 L63 38 M78 63 L63 54 M48 80 V62 M18 63 L33 54 M18 29 L33 38" stroke="#5BFF8F" stroke-width="2.2"/>
+<polygon points="48,30 63,38 63,54 48,62 33,54 33,38" fill="#0B0F0B" stroke="#5BFF8F" stroke-width="2.2"/>
+<circle cx="48" cy="42" r="8" fill="#FF79C6"/><rect x="46.2" y="48" width="3.6" height="8" fill="#FF79C6"/>
+</svg>
