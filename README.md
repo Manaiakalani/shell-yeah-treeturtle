@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/assets/logo.svg" alt="TreeTurtle logo" width="96" />
   <h1>🐢🌳 TreeTurtle: Nature Hits Different</h1>
   <p><strong>trees near you. turtle facts that slap. that's it. that's the repo.</strong></p>
   <p>
