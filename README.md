@@ -1,14 +1,21 @@
-# 🐢🌳 TreeTurtle: Nature Hits Different
-
-> **trees near you. turtle facts that slap. that's it. that's the repo.**
+<div align="center">
+  <h1>🐢🌳 TreeTurtle: Nature Hits Different</h1>
+  <p><strong>trees near you. turtle facts that slap. that's it. that's the repo.</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/vanilla-JS-F7DF1E?logo=javascript&logoColor=000" alt="Vanilla JS" />
+    <img src="https://img.shields.io/badge/framework-none_needed-22d68a" alt="No Framework" />
+    <img src="https://img.shields.io/badge/turtles-30_facts-00b894" alt="Turtles" />
+    <img src="https://img.shields.io/badge/trees-45_species-55efc4" alt="Trees" />
+    <img src="https://img.shields.io/badge/license-MIT-blue" alt="License" />
+  </p>
+  <p>
+    <a href="#quick-start">Quick Start</a> &middot;
+    <a href="#tech-stack">Tech Stack</a> &middot;
+    <a href="#license">License</a>
+  </p>
+</div>
 
 Two web apps celebrating local trees and turtle facts: because nature is lowkey fire and you deserve to know what's growing outside your window (and that turtles can breathe through their butts).
-
-![Vanilla JS](https://img.shields.io/badge/vanilla-JS-F7DF1E?logo=javascript&logoColor=000)
-![No Framework](https://img.shields.io/badge/framework-none_needed-22d68a)
-![Turtles](https://img.shields.io/badge/turtles-30_facts-00b894)
-![Trees](https://img.shields.io/badge/trees-45_species-55efc4)
-![License](https://img.shields.io/badge/license-MIT-blue)
 
 ---
 
