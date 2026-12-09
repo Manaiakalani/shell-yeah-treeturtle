@@ -17,6 +17,7 @@
     <a href="#tech-stack">Tech Stack</a> &middot;
     <a href="#license">License</a>
   </p>
+  <img src="docs/assets/hero.png" alt="TreeTurtle screenshot" width="800" />
 </div>
 
 Two web apps celebrating local trees and turtle facts: because nature is lowkey fire and you deserve to know what's growing outside your window (and that turtles can breathe through their butts).
