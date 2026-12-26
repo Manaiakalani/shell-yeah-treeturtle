@@ -11,16 +11,20 @@
     <img src="https://img.shields.io/badge/turtles-30_facts-00b894" alt="Turtles" />
     <img src="https://img.shields.io/badge/trees-45_species-55efc4" alt="Trees" />
     <img src="https://img.shields.io/badge/license-MIT-blue" alt="License" />
+    <a href="https://github.com/Manaiakalani/shell-yeah-treeturtle/actions/workflows/ci.yml"><img src="https://github.com/Manaiakalani/shell-yeah-treeturtle/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
   </p>
   <p>
     <a href="#quick-start">Quick Start</a> &middot;
     <a href="#tech-stack">Tech Stack</a> &middot;
+    <a href="#contributing">Contributing</a> &middot;
     <a href="#license">License</a>
   </p>
   <img src="docs/assets/hero.png" alt="TreeTurtle screenshot" width="800" />
 </div>
 
-Two web apps celebrating local trees and turtle facts: because nature is lowkey fire and you deserve to know what's growing outside your window (and that turtles can breathe through their butts).
+**TreeTurtle is a pair of free, zero-dependency browser apps about trees near you and turtle facts that slap: a geolocation-aware PRD Generator and a TreeTurtle Explorer.** Because nature is lowkey fire and you deserve to know what's growing outside your window (and that turtles can breathe through their butts).
+
+There is no hosted demo; run either app locally or with Docker using the steps below.
 
 ---
 
@@ -186,7 +190,14 @@ Categories: `anatomy` · `ability` · `biology` · `history` · `trivia` · `lon
 
 ## Contributing
 
-PRs welcome! Some ideas:
+PRs are welcome in [Manaiakalani/shell-yeah-treeturtle](https://github.com/Manaiakalani/shell-yeah-treeturtle/issues)! Before opening a PR, run the same checks as CI:
+
+```bash
+bash scripts/check-syntax.sh
+node scripts/validate.mjs
+```
+
+Some ideas:
 
 - 🗺️ Add more regions (Asia, Africa, South America, Oceania)
 - 🌳 Add more tree species per region
@@ -195,8 +206,14 @@ PRs welcome! Some ideas:
 - 📸 AR tree identification
 - 🏆 Gamification / achievement badges
 
+## SEO and metadata
+
+- Every page has a descriptive title, meta description, theme-color, favicon, Open Graph, and Twitter Card tags, plus JSON-LD `WebApplication` structured data on the two apps.
+- `robots.txt` at the repo root is copied to the nginx root so it applies to both `/prd-generator/` and `/explorer/`.
+- No canonical URL or sitemap is hard-coded because the project is self-hosted and no public origin is fixed; add them if you deploy it to a stable domain.
+
 ---
 
 ## License
 
-MIT: do whatever you want, just don't harm any turtles. 🐢✨
+MIT: do whatever you want, just don't harm any turtles. 🐢✨ See [LICENSE](LICENSE).

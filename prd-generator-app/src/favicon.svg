@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TreeTurtle">
+  <rect width="64" height="64" rx="14" fill="#050508"/>
+  <path d="M32 10 19 29h8v11h10V29h8z" fill="#b8f53d"/>
+  <rect x="27" y="40" width="10" height="13" rx="3" fill="#a855f7"/>
+  <circle cx="15" cy="48" r="4" fill="#a855f7"/>
+  <circle cx="49" cy="48" r="4" fill="#a855f7"/>
+</svg>
